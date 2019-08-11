@@ -1,4 +1,4 @@
-# discord_gov_bot
+Welcome to the wiki for the Discord government bot, codenamed: Capitol
 
 ## About
 A bot used to handle and simulate all the functions of a mock government
