@@ -50,29 +50,7 @@ For security reasons we do not provide the token to our bot, but as long as you 
 In order to actually use the bot, you'll need the bot to be on a server. I'm not going to go through the process of creating a server since Discord makes it quite easy, but in order to add the bot to it, you must be an Administrator, and you must get a link to it. You can get this link by going to the OAuth2 section of your bot's settings in the Discord Developer Portal, scrolling down, and clinking the check box which says "bot". A link should appear at the bottom which you can use to add the bot to your server.
 
 ## Building
-So at this point, you should have rust, the token, and the files, downloaded from this repository.
-
-### Build
-Open a terminal (Command Prompt, Konsole, Termite, etc.) and navigate to the project directory using "cd" commands. Then type the following command to build the bot: `cargo build`
-
-### Necessary Files
-After building there will be a newly created "target/debug" folder. Go there because there are still some files we need to create.
-
-#### Key
-The first file we need will be called ".key". In there, we'll put the Discord token we got earlier.
-
-#### Files
-We're also going to add a folder called "files". In the files folder we need to create a few text files, called "yeas.txt", "nays.txt", and "abst.txt". In each of these files, we need to add the list of voting commands, separated by new lines. Here is an example for "yeas.txt"
-```
-yea
-yay
-yes
-yeah
-yeet
-```
-
-#### Data
-The last thing we need to do is create a "data" folder. Inside the data folder, we'll create a "servers" folder, and that's it. That's all we need.
+So at this point, you should have rust, the token, and the files, downloaded from this repository. Open a terminal (Command Prompt, Konsole, Termite, etc.) and navigate to the project directory using "cd" commands. In the "files" folder there's a .key file. Put your discord token in there. Then type the following command to build the bot: `cargo build`
 
 ## Running
 In the "target/debug" folder there is an executable file. On Windows it'll be called "discord_gov_bot.exe" and on Linux and Mac it will simply be called "discord_gov_bot". In either case, run it. In a couple of seconds, assuming you've done everything correctly, a message will appear saying "The government is now online!" This means that your bot is up and running on your server and you may use it on any server which you've added it to. Once you close the application, the bot will go offline.
